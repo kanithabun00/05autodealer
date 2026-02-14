@@ -1,0 +1,77 @@
+/* HEADER */
+header {
+    grid-template-columns: 40px auto max-content;
+    padding-top: 1rem;
+    a {
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+        text-decoration-color: $primaryColor;
+        text-underline-offset: 5px;
+    }
+}
+
+.phone-text {
+    display: inline;
+    color: #FFFFFF;
+    font-size: 1.3rem;
+    font-weight: $lightWeight;
+    
+}
+
+.phone-icon {
+    display: none;
+}
+
+/* NAVIGATION */
+#theButton {
+    display: none;
+}
+
+#theNav {
+    grid-template-rows: 1fr;
+}
+
+#theNav ul {
+    display: flex;
+    gap: .5rem;
+    li a {
+        border: none;
+    }
+    a:hover {
+        color: #FFFFFF;
+    }
+}
+
+/* MAIN */
+main {
+    h1 {
+        margin-top: 2.5rem;
+    }
+}
+
+.containerHero {
+    p {
+        font-size: 4rem;
+    }
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $gutter;
+    section {
+        display: flex;
+        flex-direction: column;
+        flex-basis: calc(50% - ($gutter)/2);
+        margin: 4rem 0;
+    }
+    img, svg {
+        margin: 1rem auto 0 auto;
+        position: relative;
+    }
+    button {
+        margin: 1rem auto 0 auto;
+    }
+}

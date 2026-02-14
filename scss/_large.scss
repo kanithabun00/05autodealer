@@ -1,0 +1,39 @@
+header, nav, main {
+    max-width: 1600px;
+    margin: auto;
+}
+
+/* MAIN */
+.containerHero {
+    p {
+        font-size: 5.2rem;
+    }
+}
+
+.cards {
+    section {
+        flex-basis: calc(25% - (($gutter*3)/4));
+        cursor: pointer;
+    }
+    img:hover, svg:hover {
+        animation: iconSpin 1s 1;
+    }
+    /* spin animation */
+    @keyframes iconSpin {
+        from {
+                transform: rotate(0deg);
+        }
+        to {
+                transform: rotate(360deg);
+        }
+    }
+    button {
+        cursor: pointer;
+    }
+}
+
+#reviewBox {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $gutter;
+}
